@@ -1,0 +1,101 @@
+id_transacao,data,ano,mes,trimestre,nome_mes,nome_dia_semana,is_fim_de_semana,tipo_transacao,valor,id_conta,tipo_conta,saldo_atual,id_cliente,nome_cliente,cidade,idade,renda_mensal,flag_valor_alto
+1,2025-01-23,2025,1,1,Jan,Qui,0,crédito,816.13,25,poupança,38429.94,18,Srta. Marcela Barbosa,Silveira de Goiás,42,3289.25,0
+2,2026-01-02,2026,1,1,Jan,Sex,0,crédito,1627.54,20,corrente,7642.07,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,0
+3,2025-03-20,2025,3,1,Mar,Qui,0,débito,4646.2,4,corrente,33063.17,3,Milena Costela,Viana,32,4081.45,1
+4,2025-11-03,2025,11,4,Nov,Seg,0,crédito,299.05,8,poupança,35091.02,7,Pedro Silva,Rezende do Galho,23,5544.8,0
+5,2025-11-02,2025,11,4,Nov,Dom,1,crédito,3662.22,3,poupança,28867.61,20,Sra. Rafaela Fogaça,Novaes dos Dourados,69,2303.83,0
+6,2025-10-05,2025,10,4,Out,Dom,1,crédito,2668.2,25,poupança,38429.94,18,Srta. Marcela Barbosa,Silveira de Goiás,42,3289.25,0
+7,2025-05-14,2025,5,2,Mai,Qua,0,crédito,3302.16,5,corrente,42765.89,10,Enrico Borges,Oliveira das Pedras,59,14474.51,0
+8,2025-11-04,2025,11,4,Nov,Ter,0,débito,2643.09,9,corrente,26706.99,3,Milena Costela,Viana,32,4081.45,0
+9,2025-05-26,2025,5,2,Mai,Seg,0,crédito,4645.28,7,corrente,18509.05,12,Vitor Gabriel Mendonça,Rios das Flores,55,6646.53,1
+10,2025-09-02,2025,9,3,Set,Ter,0,débito,1565.46,23,poupança,48553.92,15,Srta. Marina Gonçalves,Ribeiro,39,6640.62,0
+11,2025-12-29,2025,12,4,Dez,Seg,0,débito,4499.07,15,poupança,44234.16,16,Leonardo Brito,Silveira,31,19208.44,1
+12,2025-02-28,2025,2,1,Fev,Sex,0,crédito,1247.05,4,corrente,33063.17,3,Milena Costela,Viana,32,4081.45,0
+13,2025-05-27,2025,5,2,Mai,Ter,0,crédito,114.96,11,corrente,34230.71,9,Sophie Vargas,Cardoso de Montenegro,53,5178.5,0
+14,2026-01-19,2026,1,1,Jan,Seg,0,crédito,1108.88,19,poupança,4545.47,5,Srta. Stella Sousa,Borges Grande,52,3108.37,0
+15,2025-02-24,2025,2,1,Fev,Seg,0,crédito,3159.2,23,poupança,48553.92,15,Srta. Marina Gonçalves,Ribeiro,39,6640.62,0
+16,2025-01-30,2025,1,1,Jan,Qui,0,débito,4528.05,3,poupança,28867.61,20,Sra. Rafaela Fogaça,Novaes dos Dourados,69,2303.83,1
+17,2025-10-13,2025,10,4,Out,Seg,0,débito,2575.64,3,poupança,28867.61,20,Sra. Rafaela Fogaça,Novaes dos Dourados,69,2303.83,0
+18,2025-03-16,2025,3,1,Mar,Dom,1,crédito,2432.22,22,poupança,29794.42,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+19,2025-04-29,2025,4,2,Abr,Ter,0,débito,4678.22,24,corrente,34085.52,1,Dra. Zoe Martins,Duarte da Mata,58,3559.62,1
+20,2026-01-12,2026,1,1,Jan,Seg,0,débito,3925.25,8,poupança,35091.02,7,Pedro Silva,Rezende do Galho,23,5544.8,0
+21,2025-11-03,2025,11,4,Nov,Seg,0,débito,480.69,7,corrente,18509.05,12,Vitor Gabriel Mendonça,Rios das Flores,55,6646.53,0
+22,2025-10-11,2025,10,4,Out,Sáb,1,débito,2123.66,12,corrente,41090.13,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,0
+23,2025-04-19,2025,4,2,Abr,Sáb,1,crédito,3648.09,28,corrente,25384.08,9,Sophie Vargas,Cardoso de Montenegro,53,5178.5,0
+24,2025-08-18,2025,8,3,Ago,Seg,0,débito,2019.08,2,corrente,27602.03,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+25,2025-05-06,2025,5,2,Mai,Ter,0,crédito,4309.75,26,corrente,14675.01,11,Melissa Marques,Silva,44,5578.15,1
+26,2025-11-17,2025,11,4,Nov,Seg,0,débito,959.14,7,corrente,18509.05,12,Vitor Gabriel Mendonça,Rios das Flores,55,6646.53,0
+27,2025-02-14,2025,2,1,Fev,Sex,0,débito,2115.19,5,corrente,42765.89,10,Enrico Borges,Oliveira das Pedras,59,14474.51,0
+28,2025-10-09,2025,10,4,Out,Qui,0,crédito,1256.53,15,poupança,44234.16,16,Leonardo Brito,Silveira,31,19208.44,0
+29,2025-09-21,2025,9,3,Set,Dom,1,crédito,4042.03,15,poupança,44234.16,16,Leonardo Brito,Silveira,31,19208.44,1
+30,2025-07-24,2025,7,3,Jul,Qui,0,crédito,3264.2,2,corrente,27602.03,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+31,2025-05-22,2025,5,2,Mai,Qui,0,crédito,4632.57,3,poupança,28867.61,20,Sra. Rafaela Fogaça,Novaes dos Dourados,69,2303.83,1
+32,2025-07-16,2025,7,3,Jul,Qua,0,débito,2038.01,6,poupança,13898.68,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+33,2025-07-22,2025,7,3,Jul,Ter,0,crédito,4324.61,7,corrente,18509.05,12,Vitor Gabriel Mendonça,Rios das Flores,55,6646.53,1
+34,2025-07-17,2025,7,3,Jul,Qui,0,débito,1901.08,6,poupança,13898.68,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+35,2025-08-25,2025,8,3,Ago,Seg,0,débito,4633.33,9,corrente,26706.99,3,Milena Costela,Viana,32,4081.45,1
+36,2025-02-15,2025,2,1,Fev,Sáb,1,débito,2120.81,10,corrente,23113.01,8,Srta. Mirella Câmara,Vieira,50,12637.35,0
+37,2025-12-07,2025,12,4,Dez,Dom,1,crédito,957.59,5,corrente,42765.89,10,Enrico Borges,Oliveira das Pedras,59,14474.51,0
+38,2025-09-05,2025,9,3,Set,Sex,0,crédito,2900.11,2,corrente,27602.03,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+39,2025-02-06,2025,2,1,Fev,Qui,0,crédito,1574.89,24,corrente,34085.52,1,Dra. Zoe Martins,Duarte da Mata,58,3559.62,0
+40,2025-02-06,2025,2,1,Fev,Qui,0,crédito,2389.17,19,poupança,4545.47,5,Srta. Stella Sousa,Borges Grande,52,3108.37,0
+41,2026-01-04,2026,1,1,Jan,Dom,1,crédito,4804.29,2,corrente,27602.03,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,1
+42,2026-01-05,2026,1,1,Jan,Seg,0,crédito,937.27,28,corrente,25384.08,9,Sophie Vargas,Cardoso de Montenegro,53,5178.5,0
+43,2025-03-07,2025,3,1,Mar,Sex,0,débito,4310.48,22,poupança,29794.42,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,1
+44,2025-08-16,2025,8,3,Ago,Sáb,1,crédito,4708.56,4,corrente,33063.17,3,Milena Costela,Viana,32,4081.45,1
+45,2025-08-16,2025,8,3,Ago,Sáb,1,crédito,2976.65,19,poupança,4545.47,5,Srta. Stella Sousa,Borges Grande,52,3108.37,0
+46,2025-05-14,2025,5,2,Mai,Qua,0,débito,3290.29,14,poupança,10631.33,7,Pedro Silva,Rezende do Galho,23,5544.8,0
+47,2025-10-10,2025,10,4,Out,Sex,0,débito,1311.22,30,corrente,7641.96,17,Diogo da Rocha,Viana,39,3390.89,0
+48,2025-09-22,2025,9,3,Set,Seg,0,crédito,1335.42,8,poupança,35091.02,7,Pedro Silva,Rezende do Galho,23,5544.8,0
+49,2025-10-05,2025,10,4,Out,Dom,1,débito,3231.05,22,poupança,29794.42,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+50,2025-02-06,2025,2,1,Fev,Qui,0,crédito,4645.8,11,corrente,34230.71,9,Sophie Vargas,Cardoso de Montenegro,53,5178.5,1
+51,2025-09-01,2025,9,3,Set,Seg,0,crédito,2296.84,1,corrente,48655.79,15,Srta. Marina Gonçalves,Ribeiro,39,6640.62,0
+52,2025-05-11,2025,5,2,Mai,Dom,1,débito,2692.8,3,poupança,28867.61,20,Sra. Rafaela Fogaça,Novaes dos Dourados,69,2303.83,0
+53,2025-05-29,2025,5,2,Mai,Qui,0,crédito,4666.96,5,corrente,42765.89,10,Enrico Borges,Oliveira das Pedras,59,14474.51,1
+54,2025-09-12,2025,9,3,Set,Sex,0,débito,1228.98,29,poupança,42083.47,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+55,2025-05-28,2025,5,2,Mai,Qua,0,débito,2196.54,6,poupança,13898.68,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+56,2025-10-03,2025,10,4,Out,Sex,0,crédito,4919.43,20,corrente,7642.07,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,1
+57,2025-04-16,2025,4,2,Abr,Qua,0,débito,4087.35,22,poupança,29794.42,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,1
+58,2025-10-22,2025,10,4,Out,Qua,0,crédito,3320.31,30,corrente,7641.96,17,Diogo da Rocha,Viana,39,3390.89,0
+59,2025-12-27,2025,12,4,Dez,Sáb,1,crédito,585.99,9,corrente,26706.99,3,Milena Costela,Viana,32,4081.45,0
+60,2025-04-17,2025,4,2,Abr,Qui,0,débito,2770.59,24,corrente,34085.52,1,Dra. Zoe Martins,Duarte da Mata,58,3559.62,0
+61,2025-11-29,2025,11,4,Nov,Sáb,1,débito,3028.1,10,corrente,23113.01,8,Srta. Mirella Câmara,Vieira,50,12637.35,0
+62,2025-05-19,2025,5,2,Mai,Seg,0,débito,3440.61,7,corrente,18509.05,12,Vitor Gabriel Mendonça,Rios das Flores,55,6646.53,0
+63,2025-07-03,2025,7,3,Jul,Qui,0,crédito,2447.77,17,poupança,37350.69,8,Srta. Mirella Câmara,Vieira,50,12637.35,0
+64,2025-02-08,2025,2,1,Fev,Sáb,1,débito,3175.08,3,poupança,28867.61,20,Sra. Rafaela Fogaça,Novaes dos Dourados,69,2303.83,0
+65,2025-07-02,2025,7,3,Jul,Qua,0,crédito,27.69,2,corrente,27602.03,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+66,2025-12-29,2025,12,4,Dez,Seg,0,crédito,4899.19,21,poupança,29820.45,6,Yan Brito,Almeida,45,2087.98,1
+67,2025-06-16,2025,6,2,Jun,Seg,0,débito,2214.76,24,corrente,34085.52,1,Dra. Zoe Martins,Duarte da Mata,58,3559.62,0
+68,2025-03-23,2025,3,1,Mar,Dom,1,crédito,58.25,18,poupança,18099.82,14,Breno Costa,da Cunha do Galho,28,14415.58,0
+69,2025-07-07,2025,7,3,Jul,Seg,0,crédito,3458.19,29,poupança,42083.47,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+70,2025-11-10,2025,11,4,Nov,Seg,0,débito,189.78,18,poupança,18099.82,14,Breno Costa,da Cunha do Galho,28,14415.58,0
+71,2025-06-03,2025,6,2,Jun,Ter,0,débito,2767.1,19,poupança,4545.47,5,Srta. Stella Sousa,Borges Grande,52,3108.37,0
+72,2025-10-10,2025,10,4,Out,Sex,0,débito,218.73,5,corrente,42765.89,10,Enrico Borges,Oliveira das Pedras,59,14474.51,0
+73,2025-12-12,2025,12,4,Dez,Sex,0,crédito,4666.11,29,poupança,42083.47,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,1
+74,2025-07-14,2025,7,3,Jul,Seg,0,crédito,1795.47,29,poupança,42083.47,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+75,2025-11-05,2025,11,4,Nov,Qua,0,débito,522.94,22,poupança,29794.42,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+76,2025-08-04,2025,8,3,Ago,Seg,0,crédito,3749.89,20,corrente,7642.07,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,0
+77,2025-09-19,2025,9,3,Set,Sex,0,crédito,820.88,28,corrente,25384.08,9,Sophie Vargas,Cardoso de Montenegro,53,5178.5,0
+78,2025-09-30,2025,9,3,Set,Ter,0,crédito,2067.35,29,poupança,42083.47,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+79,2025-05-19,2025,5,2,Mai,Seg,0,débito,4623.19,24,corrente,34085.52,1,Dra. Zoe Martins,Duarte da Mata,58,3559.62,1
+80,2025-10-04,2025,10,4,Out,Sáb,1,crédito,3352.84,26,corrente,14675.01,11,Melissa Marques,Silva,44,5578.15,0
+81,2025-03-29,2025,3,1,Mar,Sáb,1,crédito,804.4,9,corrente,26706.99,3,Milena Costela,Viana,32,4081.45,0
+82,2025-04-20,2025,4,2,Abr,Dom,1,débito,4362.11,13,poupança,13387.04,11,Melissa Marques,Silva,44,5578.15,1
+83,2025-06-14,2025,6,2,Jun,Sáb,1,débito,1005.87,8,poupança,35091.02,7,Pedro Silva,Rezende do Galho,23,5544.8,0
+84,2025-10-02,2025,10,4,Out,Qui,0,crédito,1532.9,12,corrente,41090.13,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,0
+85,2025-08-09,2025,8,3,Ago,Sáb,1,crédito,128.09,8,poupança,35091.02,7,Pedro Silva,Rezende do Galho,23,5544.8,0
+86,2025-04-24,2025,4,2,Abr,Qui,0,crédito,1648.03,13,poupança,13387.04,11,Melissa Marques,Silva,44,5578.15,0
+87,2025-04-17,2025,4,2,Abr,Qui,0,débito,1402.83,25,poupança,38429.94,18,Srta. Marcela Barbosa,Silveira de Goiás,42,3289.25,0
+88,2025-06-09,2025,6,2,Jun,Seg,0,débito,4905.94,22,poupança,29794.42,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,1
+89,2025-10-08,2025,10,4,Out,Qua,0,débito,585.56,1,corrente,48655.79,15,Srta. Marina Gonçalves,Ribeiro,39,6640.62,0
+90,2025-05-22,2025,5,2,Mai,Qui,0,débito,2907.14,6,poupança,13898.68,4,Dr. Lucas Gabriel Porto,Brito,24,14018.94,0
+91,2025-10-10,2025,10,4,Out,Sex,0,débito,550.93,2,corrente,27602.03,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0
+92,2025-06-02,2025,6,2,Jun,Seg,0,débito,3645.44,12,corrente,41090.13,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,0
+93,2025-11-04,2025,11,4,Nov,Ter,0,crédito,3034.98,14,poupança,10631.33,7,Pedro Silva,Rezende do Galho,23,5544.8,0
+94,2025-12-27,2025,12,4,Dez,Sáb,1,crédito,4498.53,13,poupança,13387.04,11,Melissa Marques,Silva,44,5578.15,1
+95,2026-01-20,2026,1,1,Jan,Ter,0,débito,231.49,9,corrente,26706.99,3,Milena Costela,Viana,32,4081.45,0
+96,2025-12-22,2025,12,4,Dez,Seg,0,crédito,2604.4,1,corrente,48655.79,15,Srta. Marina Gonçalves,Ribeiro,39,6640.62,0
+97,2025-03-25,2025,3,1,Mar,Ter,0,débito,2162.17,12,corrente,41090.13,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,0
+98,2025-04-30,2025,4,2,Abr,Qua,0,crédito,1576.44,20,corrente,7642.07,2,Rafael Aragão,Gonçalves de Pires,65,6588.04,0
+99,2025-04-13,2025,4,2,Abr,Dom,1,débito,4501.23,24,corrente,34085.52,1,Dra. Zoe Martins,Duarte da Mata,58,3559.62,1
+100,2025-02-25,2025,2,1,Fev,Ter,0,débito,2047.88,22,poupança,29794.42,13,Maria Vitória Pacheco,da Conceição das Flores,18,15537.94,0

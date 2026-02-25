@@ -1,0 +1,21 @@
+id_cliente,nome,idade,cidade,renda
+1,Dra. Zoe Martins,58,Duarte da Mata,3559.62
+2,Rafael Aragão,65,Gonçalves de Pires,6588.04
+3,Milena Costela,32,Viana,4081.45
+4,Dr. Lucas Gabriel Porto,24,Brito,14018.94
+5,Srta. Stella Sousa,52,Borges Grande,3108.37
+6,Yan Brito,45,Almeida,2087.98
+7,Pedro Silva,23,Rezende do Galho,5544.8
+8,Srta. Mirella Câmara,50,Vieira,12637.35
+9,Sophie Vargas,53,Cardoso de Montenegro,5178.5
+10,Enrico Borges,59,Oliveira das Pedras,14474.51
+11,Melissa Marques,44,Silva,5578.15
+12,Vitor Gabriel Mendonça,55,Rios das Flores,6646.53
+13,Maria Vitória Pacheco,18,da Conceição das Flores,15537.94
+14,Breno Costa,28,da Cunha do Galho,14415.58
+15,Srta. Marina Gonçalves,39,Ribeiro,6640.62
+16,Leonardo Brito,31,Silveira,19208.44
+17,Diogo da Rocha,39,Viana,3390.89
+18,Srta. Marcela Barbosa,42,Silveira de Goiás,3289.25
+19,Ana Cecília Pimenta,40,Monteiro,12668.93
+20,Sra. Rafaela Fogaça,69,Novaes dos Dourados,2303.83
