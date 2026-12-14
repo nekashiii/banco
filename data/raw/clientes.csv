@@ -1,0 +1,506 @@
+id_cliente,nome,idade,cidade,renda
+1,Natália Lima Alves,49,Curitiba,2116.36
+2,Luana Teixeira Marques,40,São Paulo,3670.86
+3,Bruno Fernandes Gomes,20,São Paulo,6694.01
+4,Rafaela Oliveira Freitas,39,Brasília,2854.69
+5,Diego Pinto Martins,45,Recife,9771.27
+6,Gabriela Moreira Fernandes,36,Belo Horizonte,1871.37
+7,Daniela Moura Costa,38,Brasília,6245.78
+8,Carolina Almeida Oliveira,35,Manaus,2086.84
+9,Mariana Ramos Nunes,66,Campinas,3975.57
+10,  Rodrigo Machado Correia ,30,Rio de Janeiro,4836.14
+11,Gustavo Moura Rodrigues,44,Rio de Janeiro,1412.00
+12,Helena Teixeira Fernandes,35,Porto Alegre,8284.80
+13,Gabriela Barbosa Gonçalves,31,Fortaleza,4963.18
+14,Ana Moura Rocha,45,Brasília,7398.68
+15,Patrícia Pinto Ferreira,75,São Paulo,3815.35
+16,João Araújo Costa,55,São Paulo,5499.05
+17,Luana Barbosa Nunes,33,Uberlândia,3515.95
+18,Bruno Santos Correia,44,Salvador,"2393,11"
+19,Lucas Lopes Fernandes,52,Curitiba,2012.72
+20,João Marques Martins,68,São Paulo,"3384,59"
+21,Carolina Nunes Dias,40,Manaus,"R$ 5.704,12"
+22,Igor Lopes Rodrigues,45,Belo Horizonte,"2552,43"
+23,Leonardo Cardoso Carvalho,25,Campinas,3874.30
+24,Igor Vieira Machado,19,Curitiba,1412.00
+25,Mariana Souza Correia,50,Recife,4090.14
+26,Marcelo Costa Souza,25,Ribeirão Preto,1872.86
+27,Helena Pinto Lopes,47,Salvador,5199.71
+28,Rafaela Carvalho Rocha,50,São Paulo,4589.29
+29,  Daniela Silva Freitas ,36,Fortaleza,1534.04
+30,Caio Rodrigues Lopes,45,Rio de Janeiro,"R$ 4.045,57"
+31,Gabriela Lima Soares,52,São Paulo,6591.03
+32,Mariana Soares Gonçalves,35,Brasília,4687.37
+33,Ana Dias Lima,28,Fortaleza,"2395,81"
+34,Daniela Gomes Teixeira,45,São Paulo,"R$ 3.726,54"
+35,Camila Nascimento Carvalho,41,Curitiba,1778.11
+36,Letícia Marques Santos,46,São Paulo,2943.11
+37,Patrícia Fernandes Costa,40,Manaus,7062.95
+38,Igor Nascimento Barbosa,61,Goiânia,1412.00
+39,Daniela Fernandes Nascimento,50,Fortaleza,3598.95
+40,Gabriela Moura Machado,45,Rio de Janeiro,7681.38
+41,Matheus Martins Andrade,75,Belo Horizonte,"2196,25"
+42,Vitória Gonçalves Barbosa,48,Curitiba,"R$ 5.012,61"
+43,Eduardo Ribeiro Campos,45,Salvador,"R$ 1.558,92"
+44,Thiago Rocha Freitas,36,Belo Horizonte,1412.00
+45,Vinícius Dias Ferreira,57,Goiânia,"R$ 4.888,27"
+46,Daniela Freitas Marques,34,Campinas,1886.34
+47,Ana Alves Machado,39,São Paulo,3155.19
+48,Helena Freitas Lima,42,Manaus,7807.85
+49,Lucas Machado Araújo,47,Belo Horizonte,6208.03
+50,Sofia Santana Ramos,41,Fortaleza,18843.70
+51,Matheus Ferreira Lima,36,São Paulo,2328.05
+52,Igor Marques Souza,33,São Paulo,2655.36
+53,Rafael Moreira Cardoso,47,São Paulo,"R$ 16.735,57"
+54,Matheus Moura Almeida,61,Brasília,7953.08
+55,Larissa Freitas Lima,39,Londrina,8426.18
+56,Gustavo Lima Freitas,47,São Paulo,4932.98
+57,Sofia Marques Soares,41,Goiânia,1412.00
+58,Daniela Oliveira Santos,25,João Pessoa,4588.08
+59,  Rafael Carvalho Freitas ,31,Curitiba,1412.00
+60,Larissa Barbosa Alves,47,Salvador,5479.39
+61,Patrícia Alves Barbosa,65,Belém,1494.09
+62,Gustavo Andrade Rodrigues,75,Brasília,3933.38
+63,Juliana Machado Ribeiro,59,Recife,8436.55
+64,Gustavo Correia Fernandes,58,Rio de Janeiro,4117.46
+65,Rafael Campos Moreira,35,Rio de Janeiro,2611.21
+66,Sofia Moura Fernandes,43,Salvador,3180.56
+67,Patrícia Cardoso Ramos,34,Belo Horizonte,2505.55
+68,  Diego Cardoso Araújo ,40,Brasília,1662.77
+69,Rafaela Almeida Pereira,37,Recife,4500.38
+70,João Fernandes Correia,69,Londrina,3656.33
+71,Letícia Barbosa Silva,28,Recife,1776.98
+72,Gabriela Silva Pinto,25,Rio de Janeiro,4472.30
+73,Carolina Gomes Gomes,71,Goiânia,2677.91
+74,Thiago Campos Almeida,34,Manaus,3446.70
+75,  Rafael Campos Souza ,36,Fortaleza,3857.32
+76,Larissa Lopes Ribeiro,33,Salvador,1412.00
+77,Thaís Vieira Freitas,51,São Paulo,4023.20
+78,Luana Machado Pereira,57,Brasília,6232.99
+79,Rafael Vieira Mendes,59,São Paulo,1697.24
+80,Fernanda Moura Oliveira,69,Campinas,2872.86
+81,Rafael Correia Santos,23,Uberlândia,1412.00
+82,Henrique Fernandes Ribeiro,24,Uberlândia,4078.62
+83,André Alves Costa,72,Rio de Janeiro,2535.28
+84,Igor Ferreira Rocha,69,São Paulo,5881.10
+85,Carolina Martins Santana,62,Rio de Janeiro,7036.53
+86,Thaís Mendes Ramos,55,São Paulo,2041.62
+87,Pedro Marques Ferreira,34,São Paulo,1422.13
+88,Thaís Gonçalves Fernandes,69,Rio de Janeiro,3435.14
+89,Thiago Gonçalves Lima,42,Campinas,2428.44
+90,  Ana Vieira Barbosa ,40,Belém,9050.08
+91,Bruno Araújo Teixeira,62,Rio de Janeiro,"3119,78"
+92,Gabriel Oliveira Rocha,74,Porto Alegre,1658.72
+93,Juliana Ramos Oliveira,39,São Paulo,9117.22
+94,Vinícius Nunes Ferreira,28,Belém,3961.99
+95,Leonardo Teixeira Oliveira,39,Fortaleza,1820.87
+96,Gabriela Alves Mendes,36,São Paulo,2415.89
+97,Gustavo Gomes Lopes,37,Brasília,1657.96
+98,Rodrigo Gomes Almeida,31,Belo Horizonte,3375.88
+99,Henrique Nascimento Correia,21,Rio de Janeiro,2961.13
+100,Thaís Vieira Santos,42,Londrina,3154.00
+101,Carolina Moura Ramos,46,Goiânia,8602.38
+102,Luana Campos Soares,34,Curitiba,4631.89
+103,Camila Barbosa Mendes,60,São Paulo,14315.71
+104,Luana Lima Teixeira,65,Campinas,"2357,52"
+105,Helena Freitas Rodrigues,35,São Paulo,1412.00
+106,Felipe Silva Soares,53,Brasília,6733.68
+107,Diego Alves Almeida,50,Belo Horizonte,6791.34
+108,Igor Barbosa Marques,37,São Paulo,4661.59
+109,Matheus Lima Moreira,78,Belo Horizonte,1438.45
+110,Juliana Marques Alves,69,Goiânia,2077.90
+111,Henrique Lopes Andrade,35,São Paulo,4108.21
+112,Luana Pereira Freitas,73,São Paulo,2053.67
+113,Isabela Pinto Carvalho,72,São Paulo,1412.00
+114,Juliana Moura Silva,33,Rio de Janeiro,5334.96
+115,  Beatriz Lima Silva ,45,Rio de Janeiro,5673.77
+116,Gabriel Santana Pereira,22,Porto Alegre,1828.28
+117,Vinícius Oliveira Santana,44,Rio de Janeiro,1758.96
+118,Gabriela Ramos Mendes,79,São Paulo,4443.93
+119,Pedro Rocha Moreira,26,Uberlândia,1412.00
+120,Pedro Carvalho Machado,47,Belo Horizonte,11623.68
+121,Gustavo Rocha Soares,41,Rio de Janeiro,3394.88
+122,Rodrigo Araújo Araújo,26,Rio de Janeiro,"R$ 5.286,41"
+123,Rafael Gonçalves Carvalho,50,São Paulo,4878.92
+124,Sofia Pinto Almeida,38,Manaus,3705.78
+125,Beatriz Moura Fernandes,58,São Paulo,5292.80
+126,Juliana Pinto Nunes,66,São Paulo,"2579,79"
+127,Igor Dias Costa,28,Rio de Janeiro,2808.85
+128,Fernanda Fernandes Mendes,46,Curitiba,"R$ 1.616,55"
+129,Gustavo Pereira Vieira,35,Curitiba,4301.15
+130,Helena Silva Ramos,36,Porto Alegre,4821.61
+131,Caio Rodrigues Nunes,52,Belém,4143.15
+132,Rafael Nunes Marques,66,Rio de Janeiro,7490.26
+133,Diego Ferreira Machado,32,Belém,6916.64
+134,Bruno Almeida Dias,44,Manaus,3387.89
+135,Caio Gomes Lopes,44,São Paulo,1412.00
+136,Leonardo Freitas Pinto,31,Porto Alegre,3829.89
+137,André Gomes Mendes,46,São Paulo,5893.94
+138,  Vitória Freitas Mendes ,35,São Paulo,"1412,00"
+139,Rodrigo Araújo Oliveira,49,Belo Horizonte,"R$ 4.861,85"
+140,Carolina Mendes Alves,37,Goiânia,3281.27
+141,Henrique Mendes Santana,27,Brasília,3058.32
+142,Thiago Souza Dias,36,São Paulo,2853.40
+143,Thiago Gomes Dias,36,São Paulo,6430.13
+144,Isabela Moura Ferreira,36,Rio de Janeiro,5290.25
+145,Marcelo Ferreira Machado,58,Brasília,10621.87
+146,Luana Almeida Lima,70,São Paulo,1412.00
+147,Marcelo Oliveira Dias,43,Campinas,4550.22
+148,Vinícius Costa Mendes,31,São Paulo,1412.00
+149,Henrique Almeida Teixeira,72,São Paulo,4230.10
+150,  Rafael Mendes Freitas ,65,Porto Alegre,1412.00
+151,Thiago Lima Soares,40,São Paulo,2363.44
+152,Helena Vieira Ferreira,68,Porto Alegre,4618.45
+153,Natália Mendes Nascimento,31,Natal,1412.00
+154,Natália Santos Rocha,39,Natal,3135.02
+155,João Lima Cardoso,57,Belo Horizonte,2305.86
+156,Thiago Santana Machado,35,São Paulo,"6868,30"
+157,Igor Rodrigues Pereira,25,Belém,1687.82
+158,Thaís Machado Silva,49,Fortaleza,5466.01
+159,Lucas Gonçalves Araújo,50,São Paulo,1626.76
+160,Caio Rodrigues Nascimento,39,São Paulo,2125.72
+161,Caio Teixeira Dias,46,Goiânia,5517.38
+162,Isabela Rodrigues Freitas,42,São Paulo,6588.24
+163,Felipe Teixeira Cardoso,63,São Paulo,"R$ 2.566,79"
+164,Diego Machado Nunes,38,Porto Alegre,2848.70
+165,Marcelo Fernandes Ferreira,73,Recife,2594.90
+166,Fernanda Rocha Vieira,59,Rio de Janeiro,"R$ 4.001,96"
+167,Caio Campos Machado,51,Rio de Janeiro,3541.42
+168,Larissa Santos Gomes,27,Belém,3266.24
+169,Diego Moreira Pinto,30,São Paulo,1412.00
+170,Isabela Santana Andrade,38,Rio de Janeiro,3260.73
+171,Eduardo Araújo Pereira,29,São Paulo,4434.28
+172,Daniela Mendes Ribeiro,78,Florianópolis,2386.01
+173,Caio Rodrigues Araújo,51,Brasília,7006.17
+174,Helena Martins Lima,52,São Paulo,7653.98
+175,Isabela Campos Ferreira,46,São Paulo,1412.00
+176,Rafael Rodrigues Lima,42,Ribeirão Preto,3266.39
+177,Pedro Correia Ribeiro,51,Porto Alegre,1412.00
+178,Vitória Costa Costa,62,Rio de Janeiro,7044.88
+179,Pedro Fernandes Lima,68,Fortaleza,1458.12
+180,Larissa Campos Moura,49,Rio de Janeiro,5204.06
+181,Mariana Pinto Marques,61,Fortaleza,5204.84
+182,Patrícia Nunes Barbosa,45,Belo Horizonte,4952.71
+183,Juliana Rocha Rocha,40,Recife,"R$ 3.453,17"
+184,André Lopes Freitas,30,São Paulo,2065.02
+185,Lucas Freitas Ramos,25,Campinas,1723.01
+186,Rodrigo Nascimento Souza,39,São Paulo,3361.00
+187,Gabriela Machado Lima,50,Campinas,3896.85
+188,Luana Andrade Araújo,38,Rio de Janeiro,2735.52
+189,Vinícius Pereira Lima,45,Londrina,9770.84
+190,Lucas Oliveira Oliveira,37,São Paulo,1798.10
+191,  Vinícius Barbosa Correia ,44,Rio de Janeiro,2909.72
+192,Diego Dias Pereira,52,Londrina,1412.00
+193,Rodrigo Pinto Almeida,53,Recife,1856.18
+194,Juliana Lopes Oliveira,48,Salvador,"R$ 8.987,04"
+195,Mariana Marques Gonçalves,41,Manaus,3239.49
+196,João Santana Moreira,54,Rio de Janeiro,2603.13
+197,Rafaela Campos Cardoso,37,São Paulo,1750.63
+198,Thaís Carvalho Ramos,34,Rio de Janeiro,6221.83
+199,Matheus Moreira Nunes,57,Goiânia,"2983,20"
+200,Caio Mendes Soares,36,Porto Alegre,1530.73
+201,Gabriela Campos Correia,35,São Paulo,3491.75
+202,Bruno Cardoso Alves,34,Curitiba,2291.98
+203,João Cardoso Martins,73,Porto Alegre,1412.00
+204,Natália Teixeira Oliveira,26,Vitória,"5681,90"
+205,Thaís Oliveira Silva,32,Rio de Janeiro,2387.98
+206,Marcelo Ramos Lima,37,Belém,2964.68
+207,Rafaela Ribeiro Silva,29,Porto Alegre,1437.75
+208,Gabriela Ribeiro Lima,55,Belo Horizonte,4087.21
+209,Bruno Barbosa Correia,39,Recife,3304.96
+210,Lucas Barbosa Pereira,51,Fortaleza,"2973,21"
+211,Igor Moura Andrade,33,Rio de Janeiro,7461.16
+212,Patrícia Moura Ferreira,45,Brasília,4986.56
+213,Matheus Gomes Costa,66,Rio de Janeiro,"R$ 5.232,08"
+214,Lucas Mendes Souza,33,Belo Horizonte,3325.72
+215,Beatriz Nunes Soares,26,Goiânia,2098.47
+216,  Carolina Rodrigues Cardoso ,25,São Paulo,2123.19
+217,Eduardo Moreira Ferreira,55,Curitiba,1588.59
+218,Matheus Nunes Santana,50,São Paulo,3437.63
+219,Matheus Machado Teixeira,55,Rio de Janeiro,10052.43
+220,Beatriz Lopes Carvalho,31,São Paulo,4404.20
+221,Camila Nunes Mendes,50,São Paulo,6908.73
+222,Rafael Rocha Pinto,26,Salvador,2579.02
+223,Natália Marques Barbosa,36,Rio de Janeiro,1412.00
+224,Pedro Ramos Souza,54,Ribeirão Preto,1436.37
+225,Juliana Barbosa Moreira,56,São Paulo,2875.13
+226,Igor Souza Araújo,34,Rio de Janeiro,"R$ 4.783,36"
+227,Fernanda Mendes Andrade,39,São Paulo,2444.09
+228,Daniela Martins Correia,35,Recife,5017.64
+229,Mariana Nunes Lopes,62,Salvador,1776.61
+230,Lucas Ramos Freitas,44,São Paulo,"3253,02"
+231,Gabriel Oliveira Pinto,60,Campinas,7188.41
+232,Thaís Gomes Martins,45,Rio de Janeiro,5471.57
+233,Rafaela Ramos Ramos,43,Belo Horizonte,6446.29
+234,Matheus Souza Santana,30,São Paulo,"2967,89"
+235,Natália Rodrigues Gomes,50,São Paulo,6609.84
+236,João Ramos Santos,48,São Paulo,6471.64
+237,Letícia Alves Alves,44,Brasília,9973.56
+238,Fernanda Andrade Nunes,35,Belo Horizonte,1540.53
+239,Eduardo Araújo Cardoso,36,São Paulo,"1462,14"
+240,Rafael Alves Santana,43,Natal,2837.86
+241,Daniela Fernandes Teixeira,51,Salvador,4564.92
+242,Felipe Rodrigues Barbosa,37,São Paulo,"8344,19"
+243,Isabela Ferreira Gonçalves,39,Porto Alegre,6559.90
+244,Vinícius Moura Nunes,34,Ribeirão Preto,1412.00
+245,Pedro Moreira Machado,56,São Paulo,3705.50
+246,Daniela Ferreira Fernandes,56,São Paulo,2992.95
+247,Ana Barbosa Mendes,54,Rio de Janeiro,3293.09
+248,Gabriel Alves Santos,32,São Paulo,2617.71
+249,  Pedro Lopes Pinto ,56,Brasília,2648.57
+250,Larissa Machado Fernandes,35,Rio de Janeiro,2419.71
+251,Thiago Campos Martins,35,Belo Horizonte,1595.41
+252,Bruno Mendes Dias,39,Belo Horizonte,6279.32
+253,Luana Cardoso Rocha,47,São Paulo,2447.57
+254,Sofia Nunes Andrade,54,São Paulo,"6256,23"
+255,Igor Carvalho Mendes,45,Manaus,6088.35
+256,Isabela Barbosa Lopes,60,São Paulo,9238.98
+257,Rodrigo Nunes Teixeira,39,Brasília,"R$ 3.126,23"
+258,Matheus Moura Ferreira,45,São Paulo,6410.04
+259,  Felipe Dias Machado ,31,São Paulo,3742.99
+260,Natália Mendes Andrade,54,Rio de Janeiro,4924.12
+261,Gabriela Vieira Marques,43,Natal,3303.38
+262,Mariana Santana Cardoso,53,Rio de Janeiro,3238.61
+263,Larissa Lopes Santana,41,São Paulo,3115.75
+264,Letícia Ribeiro Machado,70,Rio de Janeiro,"1759,84"
+265,Mariana Carvalho Fernandes,41,Porto Alegre,3472.90
+266,André Martins Freitas,28,São Paulo,4277.66
+267,Felipe Correia Pereira,71,Rio de Janeiro,1995.63
+268,Vinícius Correia Ferreira,58,Curitiba,5160.11
+269,Eduardo Marques Moura,29,São Paulo,2347.25
+270,Letícia Araújo Costa,49,Brasília,7281.66
+271,Ana Ramos Lima,41,São Paulo,1823.89
+272,Henrique Ramos Costa,50,São Paulo,3460.80
+273,Larissa Freitas Pinto,36,Porto Alegre,1992.21
+274,Camila Mendes Teixeira,29,São Paulo,"R$ 4.621,39"
+275,Fernanda Mendes Pereira,50,Manaus,2164.91
+276,Gustavo Costa Campos,47,São Paulo,"2413,90"
+277,Matheus Costa Rocha,26,Londrina,2071.28
+278,  Gabriela Lima Marques ,70,Natal,3247.03
+279,André Lopes Nunes,30,Brasília,4624.34
+280,Fernanda Nunes Gonçalves,40,Porto Alegre,3189.57
+281,Fernanda Freitas Nascimento,41,Belém,3626.94
+282,André Vieira Dias,72,Salvador,5176.99
+283,Sofia Ferreira Andrade,57,São Paulo,1412.00
+284,Natália Machado Ferreira,31,Recife,2461.36
+285,Ana Silva Dias,30,Goiânia,1412.00
+286,Gabriela Alves Rocha,30,Rio de Janeiro,1412.00
+287,Juliana Rodrigues Santana,58,Salvador,"R$ 11.185,74"
+288,Gabriel Campos Mendes,38,Belém,"1412,00"
+289,Gustavo Rocha Lima,55,São Paulo,"4666,10"
+290,Beatriz Barbosa Carvalho,47,Brasília,5647.24
+291,Helena Lopes Ramos,36,Fortaleza,8305.92
+292,Eduardo Pinto Marques,21,Rio de Janeiro,1933.41
+293,Camila Souza Nunes,70,Brasília,1530.82
+294,Matheus Teixeira Campos,40,São Paulo,4577.49
+295,Daniela Barbosa Machado,66,Recife,2021.48
+296,  Thiago Souza Barbosa ,27,Curitiba,2311.64
+297,Marcelo Soares Costa,21,Rio de Janeiro,2369.79
+298,Marcelo Rodrigues Soares,53,Recife,3050.19
+299,Rafael Costa Andrade,41,São Paulo,2801.34
+300,Letícia Oliveira Araújo,51,Manaus,1412.00
+301,  Rafael Andrade Pereira ,34,Brasília,1412.00
+302,Thaís Barbosa Rocha,57,São Paulo,1697.29
+303,Patrícia Freitas Andrade,36,Salvador,10124.36
+304,Caio Silva Dias,33,São Paulo,2682.66
+305,Patrícia Marques Ramos,53,Ribeirão Preto,1725.93
+306,Marcelo Marques Andrade,35,Belo Horizonte,1736.53
+307,Rodrigo Pinto Souza,43,Belo Horizonte,4912.31
+308,André Rocha Mendes,35,São Paulo,1412.00
+309,Larissa Mendes Freitas,56,Rio de Janeiro,4388.54
+310,Helena Ferreira Costa,55,Manaus,3663.49
+311,Caio Nunes Gonçalves,47,São Paulo,1412.00
+312,Gabriela Freitas Alves,32,Manaus,3348.73
+313,Fernanda Correia Correia,59,São Paulo,6350.56
+314,Isabela Ferreira Dias,26,São Paulo,5398.61
+315,Leonardo Santos Moreira,67,Curitiba,2358.12
+316,Gabriel Araújo Cardoso,32,São Paulo,2032.66
+317,Matheus Santos Moreira,33,Manaus,6976.21
+318,Eduardo Fernandes Ribeiro,43,São Paulo,9135.61
+319,João Santana Nascimento,58,Porto Alegre,1412.00
+320,Carolina Almeida Pinto,28,Belém,3328.80
+321,Rodrigo Rocha Nascimento,60,Vitória,5618.45
+322,Luana Ramos Teixeira,69,Rio de Janeiro,3334.11
+323,Ana Dias Campos,34,São Paulo,1688.49
+324,Beatriz Gomes Correia,66,Recife,5253.74
+325,  Felipe Correia Alves ,44,Rio de Janeiro,3406.94
+326,Leonardo Rocha Ribeiro,53,Recife,3430.31
+327,Letícia Moreira Barbosa,48,Recife,"2662,38"
+328,Rafael Oliveira Ribeiro,19,Fortaleza,3805.50
+329,Juliana Dias Rodrigues,33,São Paulo,8786.73
+330,Henrique Silva Soares,63,São Paulo,11953.03
+331,Henrique Marques Costa,56,Campinas,5023.43
+332,Rafael Almeida Costa,45,Belo Horizonte,1826.61
+333,Bruno Costa Moreira,22,São Paulo,1831.82
+334,Thiago Machado Costa,73,São Paulo,2132.37
+335,Matheus Soares Vieira,40,Rio de Janeiro,7714.78
+336,Ana Machado Ferreira,45,Rio de Janeiro,3978.03
+337,Helena Barbosa Nunes,33,Belo Horizonte,"R$ 2.396,77"
+338,Eduardo Andrade Ribeiro,49,Belo Horizonte,3455.72
+339,Gabriela Ferreira Nascimento,34,Manaus,2413.70
+340,Marcelo Marques Teixeira,34,Curitiba,1488.45
+341,Camila Gonçalves Pinto,34,Florianópolis,2209.84
+342,Gustavo Martins Gomes,48,Goiânia,2122.41
+343,Felipe Araújo Rocha,66,Belém,1501.82
+344,Gabriel Pereira Marques,21,São Paulo,3929.99
+345,Matheus Nascimento Marques,71,São Paulo,10465.72
+346,  Vinícius Moura Nunes ,42,São Paulo,"2168,45"
+347,Sofia Ramos Alves,34,Ribeirão Preto,4971.79
+348,Gabriel Moura Ferreira,54,São Paulo,6161.73
+349,Larissa Rodrigues Barbosa,54,Recife,8042.18
+350,Luana Souza Lopes,44,São Paulo,4311.61
+351,Felipe Pereira Santos,33,São Paulo,2350.49
+352,Caio Costa Soares,71,Porto Alegre,2577.47
+353,Mariana Almeida Almeida,39,Curitiba,1582.56
+354,Ana Cardoso Lima,22,Fortaleza,8341.86
+355,Sofia Machado Moreira,35,Belém,5027.40
+356,Rodrigo Alves Silva,36,Brasília,3479.46
+357,Vitória Alves Cardoso,39,São Paulo,5249.59
+358,Vitória Martins Gomes,61,Brasília,1520.79
+359,André Lima Santos,61,Curitiba,6084.48
+360,Rafael Martins Dias,40,Recife,3239.93
+361,  Pedro Ribeiro Vieira ,56,São Paulo,4155.65
+362,Bruno Ferreira Almeida,58,Rio de Janeiro,5314.48
+363,Thaís Freitas Pereira,57,Belo Horizonte,"3076,32"
+364,Eduardo Santana Barbosa,69,Rio de Janeiro,"2880,77"
+365,Henrique Fernandes Carvalho,77,Porto Alegre,1991.89
+366,Vinícius Machado Machado,43,Rio de Janeiro,5238.47
+367,Ana Rocha Santana,24,São Paulo,1512.93
+368,Isabela Alves Moreira,34,Brasília,4215.85
+369,Marcelo Moura Santana,25,Rio de Janeiro,5884.26
+370,Luana Costa Nunes,38,São Paulo,6614.44
+371,Helena Andrade Oliveira,33,Rio de Janeiro,1412.00
+372,Gabriela Santos Souza,48,Curitiba,4578.56
+373,Ana Barbosa Marques,45,Curitiba,3894.33
+374,Luana Soares Santana,47,Londrina,2477.00
+375,João Dias Lopes,31,São Paulo,4988.29
+376,Fernanda Gonçalves Rodrigues,59,Recife,4582.76
+377,Letícia Oliveira Vieira,34,Rio de Janeiro,2986.75
+378,Henrique Campos Fernandes,29,Campinas,3424.01
+379,João Marques Costa,32,São Paulo,2010.20
+380,Rodrigo Cardoso Pinto,68,Curitiba,1616.41
+381,Camila Rodrigues Soares,38,Curitiba,1764.24
+382,Natália Dias Santana,44,Brasília,9811.84
+383,Eduardo Gomes Araújo,50,Florianópolis,2800.95
+384,Leonardo Costa Rodrigues,68,Porto Alegre,2978.32
+385,Eduardo Nunes Lopes,35,São Paulo,3249.92
+386,Leonardo Santos Alves,28,Rio de Janeiro,2664.86
+387,Pedro Carvalho Freitas,59,João Pessoa,13546.51
+388,Vinícius Moura Cardoso,34,Recife,"2796,76"
+389,Thaís Araújo Santana,28,Rio de Janeiro,1777.94
+390,Gabriel Alves Soares,43,Fortaleza,14084.82
+391,Bruno Alves Marques,39,São Paulo,2909.39
+392,Rodrigo Gonçalves Lima,29,Ribeirão Preto,5744.64
+393,Lucas Ribeiro Correia,45,São Paulo,3400.57
+394,Eduardo Marques Moura,50,Vitória,4887.34
+395,Isabela Lima Marques,71,Fortaleza,"6620,82"
+396,Pedro Carvalho Martins,60,São Paulo,"3921,54"
+397,Letícia Gonçalves Teixeira,66,Curitiba,1412.00
+398,Gabriel Teixeira Vieira,38,Campinas,3311.50
+399,Carolina Martins Fernandes,29,Porto Alegre,"R$ 2.400,38"
+400,Thaís Carvalho Teixeira,34,São Paulo,9622.21
+401,Patrícia Gonçalves Vieira,62,Curitiba,6129.99
+402,Pedro Souza Silva,40,Porto Alegre,9362.03
+403,Diego Correia Teixeira,61,Porto Alegre,3302.06
+404,Camila Machado Fernandes,32,Salvador,3878.02
+405,Juliana Oliveira Gomes,35,Natal,1754.20
+406,Rafael Araújo Nascimento,48,São Paulo,6856.80
+407,Larissa Marques Teixeira,70,Brasília,3090.61
+408,Mariana Campos Santana,33,Belo Horizonte,2309.01
+409,Patrícia Campos Campos,49,São Paulo,2265.29
+410,Rafaela Teixeira Vieira,39,São Paulo,5023.35
+411,Thaís Martins Rocha,44,Brasília,4028.05
+412,Daniela Carvalho Carvalho,70,Campinas,2911.04
+413,Daniela Gomes Santos,45,Belo Horizonte,8954.20
+414,Rafael Almeida Soares,25,Rio de Janeiro,4998.49
+415,Ana Campos Rodrigues,37,Porto Alegre,2970.63
+416,Fernanda Vieira Mendes,27,Rio de Janeiro,3990.85
+417,Matheus Vieira Gomes,31,Rio de Janeiro,1412.00
+418,Pedro Ferreira Barbosa,62,São Paulo,3927.46
+419,Vinícius Soares Martins,33,São Paulo,"1928,09"
+420,Daniela Vieira Rodrigues,25,São Paulo,2901.88
+421,Patrícia Alves Vieira,70,Fortaleza,1789.21
+422,Rodrigo Gomes Pinto,41,Salvador,4438.44
+423,Gustavo Fernandes Andrade,31,São Paulo,1412.00
+424,Pedro Alves Ribeiro,42,Fortaleza,3095.08
+425,Daniela Rodrigues Santos,59,Belém,6166.01
+426,Camila Araújo Soares,46,Brasília,5783.48
+427,Rodrigo Vieira Lima,56,Belo Horizonte,3313.28
+428,Vinícius Costa Gonçalves,43,São Paulo,11705.29
+429,João Nascimento Oliveira,46,São Paulo,6370.85
+430,João Freitas Oliveira,38,São Paulo,6695.90
+431,Rafaela Correia Teixeira,72,Salvador,3227.52
+432,Caio Ramos Cardoso,47,Campinas,2541.47
+433,Sofia Carvalho Gomes,41,São Paulo,2107.13
+434,Helena Cardoso Cardoso,29,Belo Horizonte,1412.00
+435,Rodrigo Costa Lima,40,Fortaleza,2697.24
+436,Felipe Moura Pinto,26,Fortaleza,"R$ 1.893,27"
+437,Thiago Cardoso Cardoso,59,São Paulo,"R$ 6.722,59"
+438,Lucas Soares Costa,57,Recife,5822.46
+439,Gabriela Santos Martins,47,Brasília,2612.33
+440,Vinícius Moura Oliveira,59,Campinas,4262.50
+441,Matheus Silva Machado,28,Brasília,14244.25
+442,Eduardo Nascimento Correia,44,Manaus,1412.00
+443,Natália Ferreira Vieira,46,Salvador,"R$ 3.669,83"
+444,Eduardo Carvalho Rocha,20,Rio de Janeiro,2476.16
+445,Rafael Andrade Campos,47,Rio de Janeiro,2418.52
+446,Diego Araújo Araújo,40,Brasília,6418.52
+447,Helena Almeida Mendes,56,Manaus,3504.71
+448,  Vinícius Souza Costa ,43,Rio de Janeiro,17067.83
+449,Fernanda Rodrigues Soares,59,São Paulo,3472.51
+450,Thiago Souza Ribeiro,39,Fortaleza,3838.92
+451,Camila Moura Gonçalves,50,Brasília,"R$ 6.447,17"
+452,Felipe Nunes Correia,24,São Paulo,3867.49
+453,Pedro Correia Nascimento,66,Rio de Janeiro,3748.77
+454,Ana Soares Ribeiro,71,Rio de Janeiro,2526.90
+455,Henrique Moreira Pinto,36,Brasília,7019.34
+456,Beatriz Cardoso Pereira,56,São Paulo,24098.58
+457,Gabriel Nascimento Santana,33,Brasília,"8531,33"
+458,Bruno Rodrigues Araújo,36,Natal,2173.45
+459,Patrícia Soares Carvalho,64,São Paulo,3284.30
+460,Fernanda Ramos Campos,38,São Paulo,4809.94
+461,Rafael Fernandes Ramos,60,São Paulo,3007.47
+462,Marcelo Machado Cardoso,39,João Pessoa,4785.57
+463,Helena Santana Freitas,61,Rio de Janeiro,6009.94
+464,Rafaela Ribeiro Araújo,39,São Paulo,"1871,03"
+465,Gabriel Andrade Andrade,38,Belém,1973.22
+466,Gabriela Fernandes Lopes,30,Salvador,3096.89
+467,Ana Ribeiro Marques,57,Brasília,6199.34
+468,Vitória Soares Araújo,44,Belém,11396.84
+469,Gabriela Mendes Dias,31,São Paulo,1937.90
+470,Caio Moura Martins,58,Salvador,2905.01
+471,Lucas Ramos Mendes,74,Campinas,1846.46
+472,Bruno Marques Campos,49,Salvador,"2677,64"
+473,Thaís Fernandes Moura,31,Fortaleza,1905.67
+474,Henrique Marques Costa,61,São Paulo,2532.61
+475,Beatriz Nunes Santana,50,Porto Alegre,"9862,28"
+476,  Vitória Almeida Lopes ,31,Porto Alegre,11540.85
+477,João Freitas Teixeira,44,Natal,1412.00
+478,Igor Pinto Machado,69,Brasília,3168.25
+479,Henrique Barbosa Andrade,38,Rio de Janeiro,4278.23
+480,Thaís Cardoso Teixeira,44,São Paulo,5384.82
+481,Thaís Moura Almeida,42,Manaus,1571.56
+482,Eduardo Moreira Almeida,63,São Paulo,3100.20
+483,  Matheus Fernandes Marques ,55,São Paulo,5240.04
+484,Vinícius Ramos Martins,29,Rio de Janeiro,2512.11
+485,Isabela Mendes Silva,23,São Paulo,4807.64
+486,Diego Freitas Oliveira,37,Rio de Janeiro,1412.00
+487,João Ribeiro Martins,26,Florianópolis,3480.97
+488,Gabriela Santana Carvalho,21,Belo Horizonte,1412.00
+489,Pedro Santana Pereira,37,São Paulo,3882.89
+490,Helena Lopes Machado,63,Rio de Janeiro,5453.79
+491,Diego Ferreira Lopes,29,São Paulo,2565.32
+492,Isabela Ramos Almeida,67,Rio de Janeiro,8176.71
+493,Isabela Soares Oliveira,38,Brasília,1572.50
+494,Caio Rocha Freitas,52,Rio de Janeiro,2793.37
+495,  Diego Freitas Silva ,45,Manaus,3019.63
+496,Vinícius Lopes Rocha,63,Recife,4102.42
+497,Pedro Gomes Campos,39,Rio de Janeiro,3741.66
+498,Isabela Ribeiro Oliveira,28,São Paulo,3169.31
+499,Marcelo Campos Correia,46,São Paulo,11189.24
+500,Leonardo Ferreira Freitas,27,Manaus,4576.66
+299,Rafael Costa Andrade,41,São Paulo,2801.34
+34,Daniela Gomes Teixeira,45,São Paulo,3726.54
+501,Registro Sem Idade,,Recife,2500
+502,Registro Idade Errada,151,Natal,3100
+503,Registro Sem Cidade,40,,4200

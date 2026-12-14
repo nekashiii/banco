@@ -1,0 +1,13 @@
+# artefatos gerados pelo pipeline (reproduzíveis com `banco-dw build`)
+build/
+
+# ambientes
+.venv/
+.conda/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Power BI / editores
+*.pbix.bak
+.vscode/

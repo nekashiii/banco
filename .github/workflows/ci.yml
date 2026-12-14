@@ -1,0 +1,51 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - name: testes
+        run: pytest -q
+      - name: build com dados reais (quality gate)
+        run: banco-dw build
+      - name: export gold
+        run: banco-dw export
+      - uses: actions/upload-artifact@v4
+        if: matrix.python-version == '3.12'
+        with:
+          name: gold-exports
+          path: |
+            build/exports/
+            build/runs/
+
+  dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: dashboard/package-lock.json
+      - run: pip install -e .
+      - name: snapshot do dashboard a partir do DW
+        run: banco-dw build && banco-dw export --json dashboard/public/data/dashboard.json
+      - name: typecheck e build
+        working-directory: dashboard
+        run: npm ci && npm run build

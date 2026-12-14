@@ -1,1 +1,3 @@
-pandas>=2.2
+# Runtime: apenas biblioteca padrão (sqlite3, csv).
+# Desenvolvimento:
+pytest>=8
