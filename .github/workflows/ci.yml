@@ -19,7 +19,7 @@ jobs:
       - run: pip install -e ".[dev]"
       - name: testes
         run: pytest -q
-      - name: build com dados reais (quality gate)
+      - name: build com a base sintética completa (quality gate)
         run: banco-dw build
       - name: export gold
         run: banco-dw export
