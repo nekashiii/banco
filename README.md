@@ -1,8 +1,10 @@
-# Data Warehouse Bancário — SQLite + SQL + Power BI
+# Data Warehouse Bancário — SQLite + SQL + dashboard React
 
 Pipeline ELT que transforma CSVs brutos de um banco (clientes, contas, transações)
-em um star schema validado e numa camada gold pronta para o Power BI.
+em um star schema validado e numa camada gold pronta para BI (dashboard React incluso; as views `vw_*` também servem ao Power BI).
 Ele **só publica o banco se todos os testes de qualidade passarem**.
+
+**Demo:** [projetofinanceirodata.netlify.app](https://projetofinanceirodata.netlify.app/) (dashboard com as 79 mil transações sintéticas)
 
 ```
 data/raw/*.csv ──► staging (stg_*, TEXT) ──► core (dim_* / fato_*) ──► gold (vw_*)
@@ -51,8 +53,8 @@ banco-dw export --json dashboard/public/data/dashboard.json   # snapshot do banc
 cd dashboard && npm install && npm run dev                      # http://localhost:5173
 ```
 
-- Mesmo layout da versão original: filtros na sidebar (ano, período, cidade, tipo de conta e de transação), 4 KPIs, evolução mensal, mix de transações, crédito vs débito e o ranking de clientes.
-- Seções novas, possíveis graças ao pipeline: transações em alerta (limites de `cfg_parametros`) e qualidade dos dados (linhagem e resultado de cada teste).
+- Filtros na sidebar (ano, período, cidade, tipo de conta e de transação), 4 KPIs, evolução mensal, mix de transações, crédito vs débito e o ranking de clientes.
+- Transações em alerta (limites de `cfg_parametros`) e uma seção de qualidade dos dados (linhagem e resultado de cada teste), que só existem porque o pipeline registra esses metadados.
 - Os filtros ficam na URL, então um recorte pode ser compartilhado por link. Funciona no celular (a sidebar vira menu).
 - Escolhendo um mês, os gráficos passam a mostrar os dias desse mês (evolução acumulada e crédito vs débito por dia).
 - O snapshot vem no grão da transação, em formato colunar compacto (centavos inteiros, dia como deslocamento): são 79 mil linhas em ~750 KB com gzip. O teste `test_snapshot_dashboard_reconcilia_com_kpi` garante que a soma bate com `vw_kpi_mensal`.
@@ -103,7 +105,7 @@ termina com código 2, o banco publicado continua intacto e o banco candidato fi
 - **Quarentena em vez de `dropna`**: linha inválida não some em silêncio. Ela vai para `rej_registros`
   com o motivo, e a taxa de rejeição é monitorada pelo gate.
 - **Publicação atômica**: o build é feito num arquivo temporário e o `os.replace` troca o arquivo só no fim.
-  O Power BI nunca lê um banco pela metade nem um banco que reprovou na qualidade.
+  Quem consome (dashboard ou Power BI) nunca lê um banco pela metade nem um banco que reprovou na qualidade.
 - **Normalização sem acento**: `norm()` (UDF Python) aplica `casefold` e remove acentos.
   O `lower()` do SQLite só trata ASCII, e por isso o `LIKE '%deb%'` não casava com `débito`.
 - **Duplicidade**: vale a primeira ocorrência no arquivo; as seguintes vão para a quarentena.
