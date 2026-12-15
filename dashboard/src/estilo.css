@@ -39,29 +39,41 @@ code { font-size: 0.85em; }
   position: fixed; inset: 0 auto 0 0; z-index: 40; width: 256px; display: flex; flex-direction: column;
   background: hsl(var(--sidebar)); color: hsl(var(--sidebar-foreground));
 }
-.sidebar-topo { display: flex; align-items: center; gap: 12px; padding: 22px 20px 20px; }
-.sidebar-topo h2 { font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.01em; }
-.sidebar-topo p { font-size: 0.8125rem; opacity: 0.6; }
+.sidebar-topo { display: flex; align-items: center; gap: 10px; padding: 24px 20px 22px; }
+.sidebar-nome { font-size: 1.125rem; font-weight: 700; letter-spacing: -0.02em; }
 .sidebar-fechar { display: none; margin-left: auto; background: none; border: 0; color: inherit; cursor: pointer; padding: 6px; }
-.sidebar-corpo { flex: 1; overflow-y: auto; padding: 8px 20px 24px; display: grid; gap: 18px; align-content: start; }
-.sidebar-secao { font-size: 0.8125rem; font-weight: 600; opacity: 0.55; padding-top: 14px; border-top: 1px solid hsl(var(--sidebar-border)); }
-.campo { display: grid; gap: 6px; }
-.campo-rotulo { font-size: 0.8125rem; font-weight: 500; opacity: 0.78; }
-.campo select {
-  width: 100%; height: 40px; padding: 0 34px 0 12px; border-radius: 9px; cursor: pointer; appearance: none;
+.sidebar-corpo { flex: 1; overflow-y: auto; padding: 0 20px 24px; display: grid; gap: 22px; align-content: start; }
+.sidebar-recorte {
+  display: flex; align-items: center; justify-content: space-between; min-height: 32px;
+  font-size: 0.8125rem; color: hsl(var(--sidebar-foreground) / 0.62);
+}
+.sidebar-recorte button {
+  background: none; border: 0; padding: 4px 0; cursor: pointer; font-weight: 600; font-size: 0.8125rem;
+  color: hsl(var(--debit)); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;
+}
+.grupo { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+.grupo legend { padding: 0; margin-bottom: 8px; font-size: 0.8125rem; font-weight: 600; color: hsl(var(--sidebar-foreground) / 0.72); }
+.grupo-dica { font-size: 0.8125rem; line-height: 1.45; color: hsl(var(--sidebar-foreground) / 0.5); }
+.segmentos { display: flex; padding: 3px; gap: 2px; border-radius: 10px; background: hsl(var(--sidebar-2)); }
+.segmentos button, .meses button {
+  flex: 1; min-width: 0; height: 32px; border: 0; border-radius: 7px; cursor: pointer;
+  font-size: 0.8125rem; font-weight: 600; background: transparent; color: hsl(var(--sidebar-foreground) / 0.72);
+  transition: background-color 0.15s, color 0.15s;
+}
+.segmentos button:hover, .meses button:hover:not(:disabled) { color: hsl(var(--sidebar-foreground)); background: hsl(var(--sidebar-foreground) / 0.06); }
+.segmentos button[aria-pressed="true"], .meses button[aria-pressed="true"] { background: hsl(var(--debit)); color: hsl(var(--sidebar)); }
+.meses { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.meses button { background: hsl(var(--sidebar-2)); text-transform: capitalize; }
+.meses button:disabled { cursor: default; opacity: 0.3; }
+.grupo select {
+  width: 100%; height: 38px; padding: 0 34px 0 12px; border-radius: 10px; cursor: pointer; appearance: none;
   color: hsl(var(--sidebar-foreground)); background: hsl(var(--sidebar-2)) no-repeat right 12px center;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23b7c7dd' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");
-  border: 1px solid transparent; transition: border-color 0.15s, background-color 0.15s;
+  border: 1px solid transparent; font-weight: 500; font-size: 0.875rem;
 }
-.campo select:hover { border-color: hsl(var(--sidebar-border)); }
-.campo.ativo select { border-color: hsl(var(--debit)); }
-.campo option { color: hsl(var(--foreground)); background: #fff; }
-.limpar {
-  display: flex; align-items: center; justify-content: center; gap: 8px; height: 38px; border-radius: 9px; cursor: pointer;
-  background: transparent; color: hsl(var(--debit)); border: 1px solid hsl(var(--debit) / 0.5); font-weight: 600; font-size: 0.8125rem;
-}
-.limpar:hover { background: hsl(var(--debit) / 0.1); }
-.sidebar-rodape { padding: 16px 20px; font-size: 0.75rem; line-height: 1.5; opacity: 0.5; }
+.grupo select.ativo { border-color: hsl(var(--debit)); font-weight: 600; }
+.grupo option { color: hsl(var(--foreground)); background: #fff; }
+.sidebar-rodape { padding: 16px 20px 20px; font-size: 0.75rem; color: hsl(var(--sidebar-foreground) / 0.42); }
 
 /* main */
 .main { margin-left: 256px; min-height: 100vh; padding: 28px 32px 40px; display: grid; gap: 20px; align-content: start; max-width: 1600px; }
