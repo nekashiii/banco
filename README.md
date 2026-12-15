@@ -4,6 +4,8 @@ Pipeline ELT que transforma CSVs brutos de um banco (clientes, contas, transaç�
 em um star schema validado e numa camada gold pronta para BI (dashboard React incluso; as views `vw_*` também servem ao Power BI).
 Ele **só publica o banco se todos os testes de qualidade passarem**.
 
+**Demo:** [projetofinanceirodata.netlify.app](https://projetofinanceirodata.netlify.app/) (dashboard com as 79 mil transações sintéticas)
+
 ```
 data/raw/*.csv ──► staging (stg_*, TEXT) ──► core (dim_* / fato_*) ──► gold (vw_*)
                          │                          │                      │
